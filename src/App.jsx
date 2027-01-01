@@ -19,7 +19,7 @@ export default function App(){
  const filtered=useMemo(()=>spirits.filter(s=>(s.name.toLowerCase().includes(query.toLowerCase())||String(s.number)===query.trim())&&(rank==="All ranks"||s.ranks.includes(rank))),[query,rank]);
  const sealUrl=svgBase+selected.sealFile;
  const detail=spiritDetails[selected.name] || {abilities:"Description not yet transcribed.",appearance:"No physical form specified in the consulted passage; artistic interpretation."};
- const portraitUrl=selected.number===1 ? "https://raw.githubusercontent.com/abraxxxas93/solomon-sigil-studio/main/public/portraits/01-bael.png" : null;
+ const portraitUrl=null;
  return <main className="shell">
   <header className="hero"><div className="brandmark">✶</div><div><p className="eyebrow">HISTORICAL GRIMOIRE RESEARCH & VECTOR ARCHIVE</p><h1>Solomon <em>Sigil</em> Studio</h1><p className="subtitle">A source-aware digital workspace for the 72 seals of the Ars Goetia.</p></div></header>
   <nav className="nav"><a href="#index">Spirit index</a><a href="#record">Selected record</a><a href="#method">Materials & timing</a><a href="#sources">Sources</a></nav>
