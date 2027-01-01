@@ -18,7 +18,8 @@ export default function App(){
  const [selected,setSelected]=useState(spirits[0]); const [view,setView]=useState("seal");
  const filtered=useMemo(()=>spirits.filter(s=>(s.name.toLowerCase().includes(query.toLowerCase())||String(s.number)===query.trim())&&(rank==="All ranks"||s.ranks.includes(rank))),[query,rank]);
  const sealUrl=svgBase+selected.sealFile;
- const detail=spiritDetails[selected.name] || {abilities:"Description not yet transcribed.",appearance:"No physical form specified in the consulted passage; artistic interpretation."};
+ const detailRecord=spiritDetails[selected.name] || ["Description not yet transcribed.","No physical form specified in the consulted passage; artistic interpretation."];
+ const detail={abilities:detailRecord[0],appearance:detailRecord[1]};
  const portraitUrl=null;
  return <main className="shell">
   <header className="hero"><div className="brandmark">✶</div><div><p className="eyebrow">HISTORICAL GRIMOIRE RESEARCH & VECTOR ARCHIVE</p><h1>Solomon <em>Sigil</em> Studio</h1><p className="subtitle">A source-aware digital workspace for the 72 seals of the Ars Goetia.</p></div></header>
