@@ -4,6 +4,14 @@ import "./styles.css";
 
 const ranks = ["All ranks","King","Duke","Prince / Prelate","Marquis","President","Earl / Count","Knight"];
 const svgBase = "https://raw.githubusercontent.com/kvgrimorium/ars-goetia-svg-sigils/main/svg/";
+const rankReference = Object.fromEntries(ranks.slice(1).map(rank => {
+ const record = spirits.find(s => s.ranks.includes(rank));
+ const index = record ? record.ranks.indexOf(rank) : -1;
+ return [rank, {
+  material: index >= 0 ? record.materials[index] : "Not specified in the source data",
+  timing: index >= 0 ? record.timing[index] : "Not specified in the source data"
+ }];
+}));
 export default function App(){
  const [query,setQuery]=useState(""); const [rank,setRank]=useState("All ranks");
  const [selected,setSelected]=useState(spirits[0]); const [view,setView]=useState("seal");
@@ -25,7 +33,7 @@ export default function App(){
    <div className="notice"><b>Source status</b><p>{selected.sourceStatus}</p><p>Mercury is toxic. Its historical mention is descriptive only; do not handle or use it in a craft process.</p></div>
    <p className="tiny">SVG source file: <a href={sealUrl} target="_blank" rel="noreferrer">{selected.sealFile}</a></p>
   </aside></div>
-  <section className="panel" id="method"><p className="eyebrow">RANK-BASED REFERENCE</p><h2>Materials & attributed construction times</h2><p className="muted">The following table summarizes the rank-based guidance reproduced in the Mathers/Crowley tradition. Individual spirit records inherit the annotation for each listed rank.</p><div className="table-wrap"><table><thead><tr><th>Rank</th><th>Seal material</th><th>Attributed time</th></tr></thead><tbody>{ranks.slice(1).map(r=><tr key={r}><td>{r}</td><td>{materials[r]}</td><td>{times[r]}</td></tr>)}</tbody></table></div><p className="tiny">These notes describe historical claims in a printed occult source. They vary across editions and have not been independently established as manuscript instructions for every spirit.</p></section>
+  <section className="panel" id="method"><p className="eyebrow">RANK-BASED REFERENCE</p><h2>Materials & attributed construction times</h2><p className="muted">The following table summarizes the rank-based guidance reproduced in the Mathers/Crowley tradition. Individual spirit records inherit the annotation for each listed rank.</p><div className="table-wrap"><table><thead><tr><th>Rank</th><th>Seal material</th><th>Attributed time</th></tr></thead><tbody>{ranks.slice(1).map(r=><tr key={r}><td>{r}</td><td>{rankReference[r].material}</td><td>{rankReference[r].timing}</td></tr>)}</tbody></table></div><p className="tiny">These notes describe historical claims in a printed occult source. They vary across editions and have not been independently established as manuscript instructions for every spirit.</p></section>
   <section className="panel sources" id="sources"><p className="eyebrow">PROVENANCE & LICENSE</p><h2>Historical fidelity before interpretation</h2><ul><li>Seal vectors: <a href="https://github.com/kvgrimorium/ars-goetia-svg-sigils" target="_blank" rel="noreferrer">Ars Goetia SVG Sigils by Grimorium</a>, traced from the public-domain Mathers/Crowley 1904 edition and dedicated under CC0 1.0.</li><li>Rank classifications and material/timing annotations: Mathers/Crowley, <i>The Goetia</i> (1904), as represented in the user's supplied Lesser Key source PDFs.</li><li>Manuscript baseline proposed for future collation: Sloane MS 3825. The linked vector images are not manuscript scans.</li></ul><p className="tiny">Attribution appreciated: Seals via Grimorium · grimorium.lat. The seal files are loaded from the upstream public repository at runtime, so the browser needs an internet connection to display them.</p></section>
   <footer>SOLOMON SIGIL STUDIO · 72-SEAL REFERENCE BUILD · 0.3.0</footer>
  </main>
