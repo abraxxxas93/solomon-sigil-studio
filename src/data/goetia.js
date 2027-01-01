@@ -5,16 +5,14 @@ export const spirits = [
     "ranks": [
       "King"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "01-bael-sigilo-ars-goetia.svg",
+    "materials": [
+      "Gold"
+    ],
+    "timing": [
+      "King: 9:00 a.m.–noon, or 3:00 p.m.–sunset"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 2,
@@ -22,16 +20,14 @@ export const spirits = [
     "ranks": [
       "Duke"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "02-agares-sigilo-ars-goetia.svg",
+    "materials": [
+      "Copper"
+    ],
+    "timing": [
+      "Duke: Sunrise–noon, in clear weather"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 3,
@@ -39,16 +35,14 @@ export const spirits = [
     "ranks": [
       "Prince / Prelate"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "03-vassago-sigilo-ars-goetia.svg",
+    "materials": [
+      "Tin"
+    ],
+    "timing": [
+      "Prince / Prelate: Any hour of the day"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 4,
@@ -56,16 +50,14 @@ export const spirits = [
     "ranks": [
       "Marquis"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "04-samigina-sigilo-ars-goetia.svg",
+    "materials": [
+      "Silver"
+    ],
+    "timing": [
+      "Marquis: 3:00 p.m.–9:00 p.m., or 9:00 p.m.–sunrise"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 5,
@@ -73,16 +65,14 @@ export const spirits = [
     "ranks": [
       "President"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "05-marbas-sigilo-ars-goetia.svg",
+    "materials": [
+      "Mercury (historical attribution; hazardous substance, not a practical material)"
+    ],
+    "timing": [
+      "President: Any time except twilight; at night unless a King is invoked"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 6,
@@ -90,16 +80,14 @@ export const spirits = [
     "ranks": [
       "Duke"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "06-valefor-sigilo-ars-goetia.svg",
+    "materials": [
+      "Copper"
+    ],
+    "timing": [
+      "Duke: Sunrise–noon, in clear weather"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 7,
@@ -107,16 +95,14 @@ export const spirits = [
     "ranks": [
       "Marquis"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "07-amon-sigilo-ars-goetia.svg",
+    "materials": [
+      "Silver"
+    ],
+    "timing": [
+      "Marquis: 3:00 p.m.–9:00 p.m., or 9:00 p.m.–sunrise"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 8,
@@ -124,16 +110,14 @@ export const spirits = [
     "ranks": [
       "Duke"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "08-barbatos-sigilo-ars-goetia.svg",
+    "materials": [
+      "Copper"
+    ],
+    "timing": [
+      "Duke: Sunrise–noon, in clear weather"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 9,
@@ -141,16 +125,14 @@ export const spirits = [
     "ranks": [
       "King"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "09-paimon-sigilo-ars-goetia.svg",
+    "materials": [
+      "Gold"
+    ],
+    "timing": [
+      "King: 9:00 a.m.–noon, or 3:00 p.m.–sunset"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 10,
@@ -158,16 +140,14 @@ export const spirits = [
     "ranks": [
       "President"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "10-buer-sigilo-ars-goetia.svg",
+    "materials": [
+      "Mercury (historical attribution; hazardous substance, not a practical material)"
+    ],
+    "timing": [
+      "President: Any time except twilight; at night unless a King is invoked"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 11,
@@ -175,16 +155,14 @@ export const spirits = [
     "ranks": [
       "Duke"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "11-gusion-sigilo-ars-goetia.svg",
+    "materials": [
+      "Copper"
+    ],
+    "timing": [
+      "Duke: Sunrise–noon, in clear weather"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 12,
@@ -192,16 +170,14 @@ export const spirits = [
     "ranks": [
       "Prince / Prelate"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "12-sitri-sigilo-ars-goetia.svg",
+    "materials": [
+      "Tin"
+    ],
+    "timing": [
+      "Prince / Prelate: Any hour of the day"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 13,
@@ -209,16 +185,14 @@ export const spirits = [
     "ranks": [
       "King"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "13-beleth-sigilo-ars-goetia.svg",
+    "materials": [
+      "Gold"
+    ],
+    "timing": [
+      "King: 9:00 a.m.–noon, or 3:00 p.m.–sunset"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 14,
@@ -226,16 +200,14 @@ export const spirits = [
     "ranks": [
       "Marquis"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "14-leraje-sigilo-ars-goetia.svg",
+    "materials": [
+      "Silver"
+    ],
+    "timing": [
+      "Marquis: 3:00 p.m.–9:00 p.m., or 9:00 p.m.–sunrise"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 15,
@@ -243,16 +215,14 @@ export const spirits = [
     "ranks": [
       "Duke"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "15-eligos-sigilo-ars-goetia.svg",
+    "materials": [
+      "Copper"
+    ],
+    "timing": [
+      "Duke: Sunrise–noon, in clear weather"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 16,
@@ -260,16 +230,14 @@ export const spirits = [
     "ranks": [
       "Duke"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "16-zepar-sigilo-ars-goetia.svg",
+    "materials": [
+      "Copper"
+    ],
+    "timing": [
+      "Duke: Sunrise–noon, in clear weather"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 17,
@@ -278,16 +246,16 @@ export const spirits = [
       "President",
       "Earl / Count"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "17-botis-sigilo-ars-goetia.svg",
+    "materials": [
+      "Mercury (historical attribution; hazardous substance, not a practical material)",
+      "Copper or silver"
+    ],
+    "timing": [
+      "President: Any time except twilight; at night unless a King is invoked",
+      "Earl / Count: Any hour of the day, in a secluded place free from noise"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 18,
@@ -295,16 +263,14 @@ export const spirits = [
     "ranks": [
       "Duke"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "18-bathin-sigilo-ars-goetia.svg",
+    "materials": [
+      "Copper"
+    ],
+    "timing": [
+      "Duke: Sunrise–noon, in clear weather"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 19,
@@ -312,16 +278,14 @@ export const spirits = [
     "ranks": [
       "Duke"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "19-sallos-sigilo-ars-goetia.svg",
+    "materials": [
+      "Copper"
+    ],
+    "timing": [
+      "Duke: Sunrise–noon, in clear weather"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 20,
@@ -329,16 +293,14 @@ export const spirits = [
     "ranks": [
       "King"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "20-purson-sigilo-ars-goetia.svg",
+    "materials": [
+      "Gold"
+    ],
+    "timing": [
+      "King: 9:00 a.m.–noon, or 3:00 p.m.–sunset"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 21,
@@ -347,16 +309,16 @@ export const spirits = [
       "President",
       "Earl / Count"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "21-marax-sigilo-ars-goetia.svg",
+    "materials": [
+      "Mercury (historical attribution; hazardous substance, not a practical material)",
+      "Copper or silver"
+    ],
+    "timing": [
+      "President: Any time except twilight; at night unless a King is invoked",
+      "Earl / Count: Any hour of the day, in a secluded place free from noise"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 22,
@@ -364,16 +326,14 @@ export const spirits = [
     "ranks": [
       "Prince / Prelate"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "22-ipos-sigilo-ars-goetia.svg",
+    "materials": [
+      "Tin"
+    ],
+    "timing": [
+      "Prince / Prelate: Any hour of the day"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 23,
@@ -381,16 +341,14 @@ export const spirits = [
     "ranks": [
       "Duke"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "23-aim-sigilo-ars-goetia.svg",
+    "materials": [
+      "Copper"
+    ],
+    "timing": [
+      "Duke: Sunrise–noon, in clear weather"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 24,
@@ -398,16 +356,14 @@ export const spirits = [
     "ranks": [
       "Marquis"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "24-naberius-sigilo-ars-goetia.svg",
+    "materials": [
+      "Silver"
+    ],
+    "timing": [
+      "Marquis: 3:00 p.m.–9:00 p.m., or 9:00 p.m.–sunrise"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 25,
@@ -416,16 +372,16 @@ export const spirits = [
       "President",
       "Earl / Count"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "25-glasya-sigilo-ars-goetia.svg",
+    "materials": [
+      "Mercury (historical attribution; hazardous substance, not a practical material)",
+      "Copper or silver"
+    ],
+    "timing": [
+      "President: Any time except twilight; at night unless a King is invoked",
+      "Earl / Count: Any hour of the day, in a secluded place free from noise"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 26,
@@ -433,16 +389,14 @@ export const spirits = [
     "ranks": [
       "Duke"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "26-bune-sigilo-ars-goetia.svg",
+    "materials": [
+      "Copper"
+    ],
+    "timing": [
+      "Duke: Sunrise–noon, in clear weather"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 27,
@@ -451,16 +405,16 @@ export const spirits = [
       "Marquis",
       "Earl / Count"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "27-ronove-sigilo-ars-goetia.svg",
+    "materials": [
+      "Silver",
+      "Copper or silver"
+    ],
+    "timing": [
+      "Marquis: 3:00 p.m.–9:00 p.m., or 9:00 p.m.–sunrise",
+      "Earl / Count: Any hour of the day, in a secluded place free from noise"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 28,
@@ -468,16 +422,14 @@ export const spirits = [
     "ranks": [
       "Duke"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "28-berith-sigilo-ars-goetia.svg",
+    "materials": [
+      "Copper"
+    ],
+    "timing": [
+      "Duke: Sunrise–noon, in clear weather"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 29,
@@ -485,16 +437,14 @@ export const spirits = [
     "ranks": [
       "Duke"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "29-astaroth-sigilo-ars-goetia.svg",
+    "materials": [
+      "Copper"
+    ],
+    "timing": [
+      "Duke: Sunrise–noon, in clear weather"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 30,
@@ -502,16 +452,14 @@ export const spirits = [
     "ranks": [
       "Marquis"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "30-forneus-sigilo-ars-goetia.svg",
+    "materials": [
+      "Silver"
+    ],
+    "timing": [
+      "Marquis: 3:00 p.m.–9:00 p.m., or 9:00 p.m.–sunrise"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 31,
@@ -519,16 +467,14 @@ export const spirits = [
     "ranks": [
       "President"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "31-foras-sigilo-ars-goetia.svg",
+    "materials": [
+      "Mercury (historical attribution; hazardous substance, not a practical material)"
+    ],
+    "timing": [
+      "President: Any time except twilight; at night unless a King is invoked"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 32,
@@ -536,16 +482,14 @@ export const spirits = [
     "ranks": [
       "King"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "32-asmodeo-sigilo-ars-goetia.svg",
+    "materials": [
+      "Gold"
+    ],
+    "timing": [
+      "King: 9:00 a.m.–noon, or 3:00 p.m.–sunset"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 33,
@@ -554,16 +498,16 @@ export const spirits = [
       "Prince / Prelate",
       "President"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "33-gaap-sigilo-ars-goetia.svg",
+    "materials": [
+      "Tin",
+      "Mercury (historical attribution; hazardous substance, not a practical material)"
+    ],
+    "timing": [
+      "Prince / Prelate: Any hour of the day",
+      "President: Any time except twilight; at night unless a King is invoked"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 34,
@@ -571,16 +515,14 @@ export const spirits = [
     "ranks": [
       "Earl / Count"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "34-furfur-sigilo-ars-goetia.svg",
+    "materials": [
+      "Copper or silver"
+    ],
+    "timing": [
+      "Earl / Count: Any hour of the day, in a secluded place free from noise"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 35,
@@ -588,16 +530,14 @@ export const spirits = [
     "ranks": [
       "Marquis"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "35-marchosias-sigilo-ars-goetia.svg",
+    "materials": [
+      "Silver"
+    ],
+    "timing": [
+      "Marquis: 3:00 p.m.–9:00 p.m., or 9:00 p.m.–sunrise"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 36,
@@ -605,16 +545,14 @@ export const spirits = [
     "ranks": [
       "Prince / Prelate"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "36-stolas-sigilo-ars-goetia.svg",
+    "materials": [
+      "Tin"
+    ],
+    "timing": [
+      "Prince / Prelate: Any hour of the day"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 37,
@@ -622,16 +560,14 @@ export const spirits = [
     "ranks": [
       "Marquis"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "37-phenex-sigilo-ars-goetia.svg",
+    "materials": [
+      "Silver"
+    ],
+    "timing": [
+      "Marquis: 3:00 p.m.–9:00 p.m., or 9:00 p.m.–sunrise"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 38,
@@ -639,16 +575,14 @@ export const spirits = [
     "ranks": [
       "Earl / Count"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "38-halphas-sigilo-ars-goetia.svg",
+    "materials": [
+      "Copper or silver"
+    ],
+    "timing": [
+      "Earl / Count: Any hour of the day, in a secluded place free from noise"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 39,
@@ -656,16 +590,14 @@ export const spirits = [
     "ranks": [
       "President"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "39-malphas-sigilo-ars-goetia.svg",
+    "materials": [
+      "Mercury (historical attribution; hazardous substance, not a practical material)"
+    ],
+    "timing": [
+      "President: Any time except twilight; at night unless a King is invoked"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 40,
@@ -673,16 +605,14 @@ export const spirits = [
     "ranks": [
       "Earl / Count"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "40-raum-sigilo-ars-goetia.svg",
+    "materials": [
+      "Copper or silver"
+    ],
+    "timing": [
+      "Earl / Count: Any hour of the day, in a secluded place free from noise"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 41,
@@ -690,16 +620,14 @@ export const spirits = [
     "ranks": [
       "Duke"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "41-focalor-sigilo-ars-goetia.svg",
+    "materials": [
+      "Copper"
+    ],
+    "timing": [
+      "Duke: Sunrise–noon, in clear weather"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 42,
@@ -707,16 +635,14 @@ export const spirits = [
     "ranks": [
       "Duke"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "42-vepar-sigilo-ars-goetia.svg",
+    "materials": [
+      "Copper"
+    ],
+    "timing": [
+      "Duke: Sunrise–noon, in clear weather"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 43,
@@ -724,16 +650,14 @@ export const spirits = [
     "ranks": [
       "Marquis"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "43-sabnock-sigilo-ars-goetia.svg",
+    "materials": [
+      "Silver"
+    ],
+    "timing": [
+      "Marquis: 3:00 p.m.–9:00 p.m., or 9:00 p.m.–sunrise"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 44,
@@ -741,16 +665,14 @@ export const spirits = [
     "ranks": [
       "Marquis"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "44-shax-sigilo-ars-goetia.svg",
+    "materials": [
+      "Silver"
+    ],
+    "timing": [
+      "Marquis: 3:00 p.m.–9:00 p.m., or 9:00 p.m.–sunrise"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 45,
@@ -759,16 +681,16 @@ export const spirits = [
       "King",
       "Earl / Count"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "45-vine-sigilo-ars-goetia.svg",
+    "materials": [
+      "Gold",
+      "Copper or silver"
+    ],
+    "timing": [
+      "King: 9:00 a.m.–noon, or 3:00 p.m.–sunset",
+      "Earl / Count: Any hour of the day, in a secluded place free from noise"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 46,
@@ -776,16 +698,14 @@ export const spirits = [
     "ranks": [
       "Earl / Count"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "46-bifrons-sigilo-ars-goetia.svg",
+    "materials": [
+      "Copper or silver"
+    ],
+    "timing": [
+      "Earl / Count: Any hour of the day, in a secluded place free from noise"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 47,
@@ -793,16 +713,14 @@ export const spirits = [
     "ranks": [
       "Duke"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "47-vual-sigilo-ars-goetia.svg",
+    "materials": [
+      "Copper"
+    ],
+    "timing": [
+      "Duke: Sunrise–noon, in clear weather"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 48,
@@ -810,16 +728,14 @@ export const spirits = [
     "ranks": [
       "President"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "48-haagenti-sigilo-ars-goetia.svg",
+    "materials": [
+      "Mercury (historical attribution; hazardous substance, not a practical material)"
+    ],
+    "timing": [
+      "President: Any time except twilight; at night unless a King is invoked"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 49,
@@ -827,16 +743,14 @@ export const spirits = [
     "ranks": [
       "Duke"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "49-crocell-sigilo-ars-goetia.svg",
+    "materials": [
+      "Copper"
+    ],
+    "timing": [
+      "Duke: Sunrise–noon, in clear weather"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 50,
@@ -844,16 +758,14 @@ export const spirits = [
     "ranks": [
       "Knight"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "50-furcas-sigilo-ars-goetia.svg",
+    "materials": [
+      "Not specified in the consulted rank-material table"
+    ],
+    "timing": [
+      "Knight: Dawn–sunrise, or 4:00 p.m.–sunset"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 51,
@@ -861,16 +773,14 @@ export const spirits = [
     "ranks": [
       "King"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "51-balam-sigilo-ars-goetia.svg",
+    "materials": [
+      "Gold"
+    ],
+    "timing": [
+      "King: 9:00 a.m.–noon, or 3:00 p.m.–sunset"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 52,
@@ -878,16 +788,14 @@ export const spirits = [
     "ranks": [
       "Duke"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "52-alloces-sigilo-ars-goetia.svg",
+    "materials": [
+      "Copper"
+    ],
+    "timing": [
+      "Duke: Sunrise–noon, in clear weather"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 53,
@@ -895,16 +803,14 @@ export const spirits = [
     "ranks": [
       "President"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "53-camio-sigilo-ars-goetia.svg",
+    "materials": [
+      "Mercury (historical attribution; hazardous substance, not a practical material)"
+    ],
+    "timing": [
+      "President: Any time except twilight; at night unless a King is invoked"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 54,
@@ -912,16 +818,14 @@ export const spirits = [
     "ranks": [
       "Duke"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "54-murmur-sigilo-ars-goetia.svg",
+    "materials": [
+      "Copper"
+    ],
+    "timing": [
+      "Duke: Sunrise–noon, in clear weather"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 55,
@@ -929,16 +833,14 @@ export const spirits = [
     "ranks": [
       "Prince / Prelate"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "55-orobas-sigilo-ars-goetia.svg",
+    "materials": [
+      "Tin"
+    ],
+    "timing": [
+      "Prince / Prelate: Any hour of the day"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 56,
@@ -946,16 +848,14 @@ export const spirits = [
     "ranks": [
       "Duke"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "56-gremory-sigilo-ars-goetia.svg",
+    "materials": [
+      "Copper"
+    ],
+    "timing": [
+      "Duke: Sunrise–noon, in clear weather"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 57,
@@ -963,16 +863,14 @@ export const spirits = [
     "ranks": [
       "President"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "57-ose-sigilo-ars-goetia.svg",
+    "materials": [
+      "Mercury (historical attribution; hazardous substance, not a practical material)"
+    ],
+    "timing": [
+      "President: Any time except twilight; at night unless a King is invoked"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 58,
@@ -980,16 +878,14 @@ export const spirits = [
     "ranks": [
       "President"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "58-amy-sigilo-ars-goetia.svg",
+    "materials": [
+      "Mercury (historical attribution; hazardous substance, not a practical material)"
+    ],
+    "timing": [
+      "President: Any time except twilight; at night unless a King is invoked"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 59,
@@ -997,16 +893,14 @@ export const spirits = [
     "ranks": [
       "Marquis"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "59-orias-sigilo-ars-goetia.svg",
+    "materials": [
+      "Silver"
+    ],
+    "timing": [
+      "Marquis: 3:00 p.m.–9:00 p.m., or 9:00 p.m.–sunrise"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 60,
@@ -1014,16 +908,14 @@ export const spirits = [
     "ranks": [
       "Duke"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "60-vapula-sigilo-ars-goetia.svg",
+    "materials": [
+      "Copper"
+    ],
+    "timing": [
+      "Duke: Sunrise–noon, in clear weather"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 61,
@@ -1032,16 +924,16 @@ export const spirits = [
       "King",
       "President"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "61-zagan-sigilo-ars-goetia.svg",
+    "materials": [
+      "Gold",
+      "Mercury (historical attribution; hazardous substance, not a practical material)"
+    ],
+    "timing": [
+      "King: 9:00 a.m.–noon, or 3:00 p.m.–sunset",
+      "President: Any time except twilight; at night unless a King is invoked"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 62,
@@ -1049,16 +941,14 @@ export const spirits = [
     "ranks": [
       "President"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "62-valac-sigilo-ars-goetia.svg",
+    "materials": [
+      "Mercury (historical attribution; hazardous substance, not a practical material)"
+    ],
+    "timing": [
+      "President: Any time except twilight; at night unless a King is invoked"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 63,
@@ -1066,16 +956,14 @@ export const spirits = [
     "ranks": [
       "Marquis"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "63-andras-sigilo-ars-goetia.svg",
+    "materials": [
+      "Silver"
+    ],
+    "timing": [
+      "Marquis: 3:00 p.m.–9:00 p.m., or 9:00 p.m.–sunrise"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 64,
@@ -1083,16 +971,14 @@ export const spirits = [
     "ranks": [
       "Duke"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "64-haures-sigilo-ars-goetia.svg",
+    "materials": [
+      "Copper"
+    ],
+    "timing": [
+      "Duke: Sunrise–noon, in clear weather"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 65,
@@ -1100,16 +986,14 @@ export const spirits = [
     "ranks": [
       "Marquis"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "65-andrealphus-sigilo-ars-goetia.svg",
+    "materials": [
+      "Silver"
+    ],
+    "timing": [
+      "Marquis: 3:00 p.m.–9:00 p.m., or 9:00 p.m.–sunrise"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 66,
@@ -1117,16 +1001,14 @@ export const spirits = [
     "ranks": [
       "Marquis"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "66-cimeies-sigilo-ars-goetia.svg",
+    "materials": [
+      "Silver"
+    ],
+    "timing": [
+      "Marquis: 3:00 p.m.–9:00 p.m., or 9:00 p.m.–sunrise"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 67,
@@ -1134,16 +1016,14 @@ export const spirits = [
     "ranks": [
       "Duke"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "67-amdusias-sigilo-ars-goetia.svg",
+    "materials": [
+      "Copper"
+    ],
+    "timing": [
+      "Duke: Sunrise–noon, in clear weather"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 68,
@@ -1151,16 +1031,14 @@ export const spirits = [
     "ranks": [
       "King"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "68-belial-sigilo-ars-goetia.svg",
+    "materials": [
+      "Gold"
+    ],
+    "timing": [
+      "King: 9:00 a.m.–noon, or 3:00 p.m.–sunset"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 69,
@@ -1168,16 +1046,14 @@ export const spirits = [
     "ranks": [
       "Marquis"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "69-decarabia-sigilo-ars-goetia.svg",
+    "materials": [
+      "Silver"
+    ],
+    "timing": [
+      "Marquis: 3:00 p.m.–9:00 p.m., or 9:00 p.m.–sunrise"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 70,
@@ -1185,16 +1061,14 @@ export const spirits = [
     "ranks": [
       "Prince / Prelate"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "70-seere-sigilo-ars-goetia.svg",
+    "materials": [
+      "Tin"
+    ],
+    "timing": [
+      "Prince / Prelate: Any hour of the day"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 71,
@@ -1202,16 +1076,14 @@ export const spirits = [
     "ranks": [
       "Duke"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "71-dantalion-sigilo-ars-goetia.svg",
+    "materials": [
+      "Copper"
+    ],
+    "timing": [
+      "Duke: Sunrise–noon, in clear weather"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   },
   {
     "number": 72,
@@ -1219,15 +1091,13 @@ export const spirits = [
     "ranks": [
       "Earl / Count"
     ],
-    "sourceStatus": "Rank classification transcribed; verify against selected edition",
-    "description": "",
-    "legions": null,
-    "appearance": "",
-    "offices": "",
-    "source": {
-      "edition": "Mathers/Crowley classification as reproduced in supplied Lesser Key PDF",
-      "pageLabel": "Classified List of the 72 Chief Spirits",
-      "manuscript": "Not yet collated"
-    }
+    "sealFile": "72-andromalius-sigilo-ars-goetia.svg",
+    "materials": [
+      "Copper or silver"
+    ],
+    "timing": [
+      "Earl / Count: Any hour of the day, in a secluded place free from noise"
+    ],
+    "sourceStatus": "Seal image: modern CC0 vectorization of a public-domain 1904 printed source; not a manuscript scan. Rank and ritual notes: Mathers/Crowley classification, pending manuscript collation."
   }
 ];
