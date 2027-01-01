@@ -1,39 +1,32 @@
 import React, { useMemo, useState } from "react";
 import { spirits } from "./data/goetia";
-import ComparisonWorkspace from "./ComparisonWorkspace";
 import "./styles.css";
 
-const ranks = ["All ranks", "King", "Duke", "Prince / Prelate", "Marquis", "President", "Earl / Count", "Knight"];
-
-export default function App() {
-  const [query,setQuery]=useState("");
-  const [rank,setRank]=useState("All ranks");
-  const [selected,setSelected]=useState(spirits[0]);
-  const filtered=useMemo(()=>spirits.filter(s=>(s.name.toLowerCase().includes(query.toLowerCase()) || String(s.number)===query.trim()) && (rank==="All ranks" || s.ranks.includes(rank))),[query,rank]);
-  return <main className="shell">
-    <header className="hero">
-      <div className="brandmark">✶</div><div><p className="eyebrow">HISTORICAL GRIMOIRE RESEARCH & VECTOR ARCHIVE</p><h1>Solomon <em>Sigil</em> Studio</h1><p className="subtitle">A source-aware digital workspace for the Lemegeton and its manuscript traditions.</p></div>
-    </header>
-    <nav className="nav"><a className="active" href="#index">Goetia index</a><a href="#books">Five books</a><a href="#workshop">Vector workshop</a><a href="#sources">Sources</a></nav>
-    <section className="stats"><div><b>72</b><span>indexed spirits</span></div><div><b>7</b><span>rank categories</span></div><div><b>5</b><span>Lemegeton books</span></div><div><b>v0.2</b><span>local prototype</span></div></section>
-    <div className="content-grid" id="index">
-      <section className="panel index-panel">
-        <div className="section-head"><div><p className="eyebrow">BOOK I · GOETIA</p><h2>Spirit index</h2></div><span className="tag">{filtered.length} results</span></div>
-        <div className="filters"><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Search name or number…" aria-label="Search spirits"/><select value={rank} onChange={e=>setRank(e.target.value)} aria-label="Filter by rank">{ranks.map(r=><option key={r}>{r}</option>)}</select></div>
-        <div className="spirit-list">{filtered.map(s=><button key={s.number} className={`spirit-row ${selected.number===s.number?"selected":""}`} onClick={()=>setSelected(s)}><span className="number">{String(s.number).padStart(2,"0")}</span><span className="spirit-name">{s.name}<small>{s.ranks.join(" · ") || "Rank not classified"}</small></span><span className="chevron">›</span></button>)}</div>
-        <p className="tiny">Rank categories follow the classification printed in the supplied Mathers/Crowley edition. Duplicate titles are retained rather than flattened.</p>
-      </section>
-      <aside className="panel detail-panel">
-        <p className="eyebrow">SPIRIT RECORD · {String(selected.number).padStart(2,"0")}</p><h2>{selected.name}</h2>
-        <div className="rank-pills">{selected.ranks.map(r=><span className="tag" key={r}>{r}</span>)}</div>
-        <div className="seal-placeholder"><div className="seal-ring">✶</div><span>Historical seal image not yet attached</span></div>
-        <dl><dt>Source record</dt><dd>Mathers/Crowley classification in supplied PDF</dd><dt>Manuscript collation</dt><dd>Pending verification against Sloane MS 3825</dd><dt>Legions / appearance / offices</dt><dd>Not yet transcribed into this record</dd></dl>
-        <div className="notice"><b>Provenance rule</b><p>Do not treat placeholder artwork or unverified text as an original manuscript reading.</p></div>
-      </aside>
-    </div>
-    <div id="workshop"><ComparisonWorkspace spirit={selected}/></div>
-    <section className="panel books" id="books"><div className="section-head"><div><p className="eyebrow">COLLECTION STRUCTURE</p><h2>The five books</h2></div></div><div className="book-grid">{[["I","Ars Goetia","72 chief spirits and their seals"],["II","Theurgia Goetia","Aerial spirits, described as both good and evil"],["III","Ars Paulina","Planetary hours and zodiacal degrees"],["IV","Ars Almadel","Spirits associated with the four altitudes"],["V","Ars Notoria","Orations, prayers and notory figures"]].map(([n,t,d])=><article className="book" key={n}><span>{n}</span><h3>{t}</h3><p>{d}</p><small>Collection record · source collation pending</small></article>)}</div></section>
-    <section className="panel sources" id="sources"><p className="eyebrow">SOURCE POLICY</p><h2>Historical fidelity before interpretation</h2><ul><li>Keep manuscript scans unchanged and separate from reconstructed SVGs.</li><li>Record edition, manuscript shelfmark, folio/page, and transcription status.</li><li>Store alternate readings as variants, not silent corrections.</li><li>Label modern interpretations and generated artwork clearly.</li></ul><p className="tiny">Primary editorial baseline proposed: the supplied Lemegeton edition following Sloane MS 3825 for Books I–IV and Robert Turner’s 1657 edition for Ars Notoria. This prototype does not yet contain verified seal images or complete spirit descriptions.</p></section>
-    <footer>SOLOMON SIGIL STUDIO · RESEARCH PROTOTYPE · 0.2.0</footer>
-  </main>;
+const ranks = ["All ranks","King","Duke","Prince / Prelate","Marquis","President","Earl / Count","Knight"];
+const svgBase = "https://raw.githubusercontent.com/kvgrimorium/ars-goetia-svg-sigils/main/svg/";
+export default function App(){
+ const [query,setQuery]=useState(""); const [rank,setRank]=useState("All ranks");
+ const [selected,setSelected]=useState(spirits[0]); const [view,setView]=useState("seal");
+ const filtered=useMemo(()=>spirits.filter(s=>(s.name.toLowerCase().includes(query.toLowerCase())||String(s.number)===query.trim())&&(rank==="All ranks"||s.ranks.includes(rank))),[query,rank]);
+ const sealUrl=svgBase+selected.sealFile;
+ return <main className="shell">
+  <header className="hero"><div className="brandmark">✶</div><div><p className="eyebrow">HISTORICAL GRIMOIRE RESEARCH & VECTOR ARCHIVE</p><h1>Solomon <em>Sigil</em> Studio</h1><p className="subtitle">A source-aware digital workspace for the 72 seals of the Ars Goetia.</p></div></header>
+  <nav className="nav"><a href="#index">Spirit index</a><a href="#record">Selected record</a><a href="#method">Materials & timing</a><a href="#sources">Sources</a></nav>
+  <section className="stats"><div><b>72</b><span>indexed spirits</span></div><div><b>72</b><span>linked SVG seals</span></div><div><b>7</b><span>rank categories</span></div><div><b>CC0</b><span>vector source license</span></div></section>
+  <div className="content-grid" id="index"><section className="panel index-panel"><div className="section-head"><div><p className="eyebrow">BOOK I · GOETIA</p><h2>Spirit index</h2></div><span className="tag">{filtered.length} results</span></div>
+   <div className="filters"><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Search name or number…" aria-label="Search spirits"/><select value={rank} onChange={e=>setRank(e.target.value)} aria-label="Filter by rank">{ranks.map(r=><option key={r}>{r}</option>)}</select></div>
+   <div className="spirit-list">{filtered.map(s=><button key={s.number} className={"spirit-row "+(selected.number===s.number?"selected":"")} onClick={()=>setSelected(s)}><span className="number">{String(s.number).padStart(2,"0")}</span><span className="spirit-name">{s.name}<small>{s.ranks.join(" · ")}</small></span><span className="chevron">›</span></button>)}</div>
+   <p className="tiny">The list preserves overlapping rank classifications in the supplied Mathers/Crowley table.</p>
+  </section>
+  <aside className="panel detail-panel" id="record"><p className="eyebrow">SPIRIT RECORD · {String(selected.number).padStart(2,"0")}</p><h2>{selected.name}</h2><div className="rank-pills">{selected.ranks.map(r=><span className="tag" key={r}>{r}</span>)}</div>
+   <div className="seal-toolbar"><button className={view==="seal"?"active":""} onClick={()=>setView("seal")}>Seal</button><button className={view==="notes"?"active":""} onClick={()=>setView("notes")}>Construction notes</button></div>
+   {view==="seal"?<div className="seal-frame"><img src={sealUrl} alt={`Sigil of ${selected.name}`} onError={e=>{e.currentTarget.style.display="none";e.currentTarget.nextSibling.style.display="block"}}/><p className="seal-error">Seal could not be loaded. Check the source repository connection.</p></div>:<div className="note-card"><b>Historical construction annotations</b><p>These are period-attributed instructions, presented for historical study. They are not verified manuscript-specific requirements.</p></div>}
+   <div className="metadata"><div><b>Traditional seal material</b><ul>{selected.materials.map((m,i)=><li key={i}>{selected.ranks[i]}: {m}</li>)}</ul></div><div><b>Attributed timing</b><ul>{selected.timing.map((t,i)=><li key={i}>{t}</li>)}</ul></div></div>
+   <div className="notice"><b>Source status</b><p>{selected.sourceStatus}</p><p>Mercury is toxic. Its historical mention is descriptive only; do not handle or use it in a craft process.</p></div>
+   <p className="tiny">SVG source file: <a href={sealUrl} target="_blank" rel="noreferrer">{selected.sealFile}</a></p>
+  </aside></div>
+  <section className="panel" id="method"><p className="eyebrow">RANK-BASED REFERENCE</p><h2>Materials & attributed construction times</h2><p className="muted">The following table summarizes the rank-based guidance reproduced in the Mathers/Crowley tradition. Individual spirit records inherit the annotation for each listed rank.</p><div className="table-wrap"><table><thead><tr><th>Rank</th><th>Seal material</th><th>Attributed time</th></tr></thead><tbody>{ranks.slice(1).map(r=><tr key={r}><td>{r}</td><td>{materials[r]}</td><td>{times[r]}</td></tr>)}</tbody></table></div><p className="tiny">These notes describe historical claims in a printed occult source. They vary across editions and have not been independently established as manuscript instructions for every spirit.</p></section>
+  <section className="panel sources" id="sources"><p className="eyebrow">PROVENANCE & LICENSE</p><h2>Historical fidelity before interpretation</h2><ul><li>Seal vectors: <a href="https://github.com/kvgrimorium/ars-goetia-svg-sigils" target="_blank" rel="noreferrer">Ars Goetia SVG Sigils by Grimorium</a>, traced from the public-domain Mathers/Crowley 1904 edition and dedicated under CC0 1.0.</li><li>Rank classifications and material/timing annotations: Mathers/Crowley, <i>The Goetia</i> (1904), as represented in the user's supplied Lesser Key source PDFs.</li><li>Manuscript baseline proposed for future collation: Sloane MS 3825. The linked vector images are not manuscript scans.</li></ul><p className="tiny">Attribution appreciated: Seals via Grimorium · grimorium.lat. The seal files are loaded from the upstream public repository at runtime, so the browser needs an internet connection to display them.</p></section>
+  <footer>SOLOMON SIGIL STUDIO · 72-SEAL REFERENCE BUILD · 0.3.0</footer>
+ </main>
 }
